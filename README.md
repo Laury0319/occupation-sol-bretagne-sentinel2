@@ -25,5 +25,4 @@ QGIS, Python (GeoPandas, Rasterio), Google Earth Engine
 À venir.
 
 ## Auteure
-[Ton prénom et nom] - Étudiante en M1 Géomatique
-LinkedIn : [ton lien LinkedIn]
+KANFONHOUE Louange - Étudiante en M1 Géomatique
