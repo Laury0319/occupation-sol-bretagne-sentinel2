@@ -46,4 +46,14 @@ Zone d'étude : Rennes Métropole
 8. Analyse des résultats et des limites
 
 ## Outils
-QGIS, Python (GeoPandas, Rasterio), Google Earth Engine,
+QGIS, Python (GeoPandas, Rasterio), Google Earth Engine, PostgreSQL/PostGIS
+
+## Résultats
+À venir.
+
+## Limites
+À compléter à la fin du projet (résolution des données, incertitude des projections climatiques, etc.).
+
+## Auteure
+[Ton prénom et nom] - Étudiante en M1 Géomatique
+LinkedIn : [ton lien LinkedIn]
